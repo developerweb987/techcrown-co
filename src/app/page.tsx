@@ -7,7 +7,7 @@ import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 
 export const metadata = {
-  title: "Techcrown Co | Next-Gen Digital Agency",
+  title: "Techcrown Co | Next-Gen Digital Co.",
   description: "Premium Web Development, UX/UI Designing, AI Frameworks, and Strategic Scalability Pipelines.",
 };
 
