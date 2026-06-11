@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Tailwind v4 ke mutabiq base HTML aur Body styling */
+html,
+body {
+  background-color: #030712; /* slate-950 */
+  color: #f8fafc; /* slate-100 */
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* Premium Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #030712;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}
